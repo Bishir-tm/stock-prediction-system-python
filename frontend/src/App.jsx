@@ -346,25 +346,9 @@ const StockPredictionDashboard = () => {
                   next trading day.
                 </p>
                 <br />
-                <p className="text-xs">
-                  Our ML models use technical indicators, price patterns, and
-                  volume data to make predictions.
-                </p>
               </div>
             )}
           </div>
-        </div>
-
-        {/* Footer */}
-        <div className="mt-12 text-center text-gray-500">
-          <p className="text-sm">
-            Stock Prediction System v1.0 | Built with React, FastAPI, and
-            Machine Learning
-          </p>
-          <p className="text-xs mt-2">
-            ⚠️ This system is for educational and research purposes only. Not
-            intended for actual trading decisions.
-          </p>
         </div>
       </div>
     </div>
